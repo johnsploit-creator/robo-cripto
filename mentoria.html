@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mentoria de criptomoedas do zero | Criptomoedas de Brasília</title>
+<meta name="description" content="Aulas particulares para quem quer aprender criptomoedas do zero, entender o risco e se proteger de golpes. Sem promessa de ganho.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#123C7A;--noite:#0B1118;--ouro:#D9A621;--gelo:#F4F7FA;--cinza:#9FB0C3;--verde:#2ED47A;--card:#111B28;--linha:#22344a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:var(--gelo);font:17px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.hero{background:linear-gradient(135deg,#0d2a56 0%,var(--azul) 55%,#1a56b0 100%);padding:70px 0 64px}
+.k{font:600 13px 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#a9c8ff;margin-bottom:14px}
+.hero h1{font-size:clamp(32px,5.2vw,52px);max-width:16em}
+.hero p{max-width:36em;font-size:19px;color:#dbe8ff;margin:18px 0 0}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{border:1px solid #6f95d3;border-radius:999px;padding:6px 14px;font-size:14px;color:#e6f0ff}
+.btn{display:inline-block;background:var(--ouro);color:#1b1402;font:700 16px 'Space Grotesk',sans-serif;border-radius:12px;padding:14px 24px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.sec{background:transparent;color:var(--gelo);border:1.5px solid var(--cinza)}
+section{padding:60px 0}
+section h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:10px}
+.sub{color:var(--cinza);max-width:40em;margin:0 0 30px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:24px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0;color:#c9d6e6;font-size:16px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--azul);font:700 16px 'Space Grotesk';margin-bottom:12px}
+.planos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plano{background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:28px 24px;display:flex;flex-direction:column;position:relative}
+.plano.dest{border:2px solid var(--ouro);background:#14212f}
+.tag{position:absolute;top:-13px;left:24px;background:var(--ouro);color:#1b1402;font:700 12px 'Space Grotesk';letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.plano h3{font-size:24px}
+.sobre{color:var(--cinza);font-size:15px;margin:6px 0 16px;min-height:44px}
+.preco{font:700 40px 'Space Grotesk',sans-serif}
+.preco small{font:500 15px Inter;color:var(--cinza)}
+.porhora{color:var(--cinza);font-size:14px;margin:2px 0 18px}
+.plano ul{list-style:none;padding:0;margin:0 0 24px;flex:1}
+.plano li{padding:7px 0 7px 26px;position:relative;font-size:15.5px;border-top:1px solid var(--linha)}
+.plano li:first-child{border-top:0}
+.plano li:before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2.5px solid var(--verde);border-bottom:2.5px solid var(--verde);transform:rotate(-45deg)}
+.plano .btn{text-align:center}
+.nao{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{padding:9px 0 9px 28px;position:relative;border-top:1px solid var(--linha)}
+.lista li:first-child{border-top:0}
+.sim li:before{content:"";position:absolute;left:3px;top:17px;width:12px;height:7px;border-left:2.5px solid var(--verde);border-bottom:2.5px solid var(--verde);transform:rotate(-45deg)}
+.nop li:before{content:"×";position:absolute;left:3px;top:6px;font:700 22px 'Space Grotesk';color:#E5534B}
+details{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font:600 17px 'Space Grotesk',sans-serif}
+details p{margin:10px 0 0;color:#c9d6e6}
+.final{background:linear-gradient(135deg,#0d2a56,var(--azul));border-radius:20px;padding:44px 30px;text-align:center}
+.final h2{margin-bottom:10px}
+.final p{color:#dbe8ff;max-width:34em;margin:0 auto 24px}
+.aviso{font-size:13.5px;color:var(--cinza);border-top:1px solid var(--linha);padding:26px 0 40px;margin-top:20px}
+@media(max-width:820px){.grid3,.planos,.nao{grid-template-columns:1fr}.hero{padding:48px 0}section{padding:44px 0}.sobre{min-height:0}}
+@media print{.btn{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="wrap">
+<div class="k">Criptomoedas de Brasília · Mentoria individual</div>
+<h1>Aprenda criptomoedas do zero, com calma e com alguém ao seu lado</h1>
+<p>Aulas particulares para quem está começando: entender o que é cripto, proteger a sua carteira, medir o risco e evitar golpes. Sem promessa de ganho e sem pressa.</p>
+<div class="pills"><span class="pill">Aulas individuais</span><span class="pill">Online ou presencial em Brasília</span><span class="pill">Linguagem simples</span><span class="pill">Prática com robô de simulação</span></div>
+<p style="margin-top:30px"><a class="btn" href="#planos">Ver os 3 pacotes</a></p>
+</div>
+</header>
+
+<section>
+<div class="wrap">
+<h2>Para quem é</h2>
+<p class="sub">Para quem já ouviu falar de cripto, mas sente que ninguém explica de um jeito que dá para entender.</p>
+<div class="grid3">
+<div class="card"><div class="num">1</div><h3>Você está começando</h3><p>Nunca comprou nada, tem medo de errar ou de cair em golpe e quer uma base sólida antes de qualquer decisão.</p></div>
+<div class="card"><div class="num">2</div><h3>Você já tem um pouco</h3><p>Já comprou alguma moeda, mas não entende bem a carteira, o risco e o que está fazendo. Quer organizar o que sabe.</p></div>
+<div class="card"><div class="num">3</div><h3>Você quer testar sem risco</h3><p>Prefere treinar com dinheiro de mentira antes de usar dinheiro real, usando o nosso robô de simulação.</p></div>
+</div>
+</div>
+</section>
+
+<section id="planos" style="background:#0e1722">
+<div class="wrap">
+<h2>Escolha o seu pacote</h2>
+<p class="sub">Quanto mais aulas, menor o valor de cada uma. Cada aula tem 1 hora. Você escolhe o ritmo e pode juntar aulas na mesma semana.</p>
+<div class="planos">
+
+<div class="plano">
+<h3 id="p1-nome"></h3>
+<div class="sobre">O essencial para começar com segurança.</div>
+<div class="preco" id="p1-preco"></div>
+<div class="porhora" id="p1-hora"></div>
+<ul>
+<li>2 aulas individuais de 1 hora</li>
+<li>O que é criptomoeda e blockchain</li>
+<li>Carteira e frase de recuperação</li>
+<li>Principais golpes e como evitar</li>
+<li>Material de apoio em PDF</li>
+</ul>
+<a class="btn sec" id="p1-btn" href="#">Quero este pacote</a>
+</div>
+
+<div class="plano dest">
+<span class="tag">Mais escolhido</span>
+<h3 id="p2-nome"></h3>
+<div class="sobre">Base completa mais prática com simulação.</div>
+<div class="preco" id="p2-preco"></div>
+<div class="porhora" id="p2-hora"></div>
+<ul>
+<li>5 aulas individuais de 1 hora</li>
+<li>Tudo do pacote anterior</li>
+<li>Como funciona uma corretora de cripto, passo a passo</li>
+<li>Risco, limite de perda e stop</li>
+<li>Prática no robô de simulação</li>
+<li>Plano de estudos para os próximos meses</li>
+</ul>
+<a class="btn" id="p2-btn" href="#">Quero este pacote</a>
+</div>
+
+<div class="plano">
+<h3 id="p3-nome"></h3>
+<div class="sobre">Acompanhamento completo, do zero à autonomia.</div>
+<div class="preco" id="p3-preco"></div>
+<div class="porhora" id="p3-hora"></div>
+<ul>
+<li>10 aulas individuais de 1 hora</li>
+<li>Tudo do pacote anterior</li>
+<li>Finanças descentralizadas (DeFi) e tokens, com cuidados</li>
+<li>Leitura de gráficos e regra de tendência</li>
+<li>Seu plano pessoal de risco, montado com você</li>
+<li>Organização do histórico e noções de declaração, com orientação para falar com contador</li>
+<li>30 dias de dúvidas pelo WhatsApp</li>
+</ul>
+<a class="btn sec" id="p3-btn" href="#">Quero este pacote</a>
+</div>
+
+</div>
+<p class="sub" style="margin:22px 0 0;font-size:15px">Aulas online por videochamada ou presenciais em Brasília. Conteúdo educativo: não indicamos moedas nem prometemos resultado.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Como funciona</h2>
+<p class="sub">Simples, em quatro passos.</p>
+<div class="grid3" style="grid-template-columns:repeat(4,1fr)">
+<div class="card"><div class="num">1</div><h3>Você escolhe</h3><p>Clica no pacote e fala com a gente.</p></div>
+<div class="card"><div class="num">2</div><h3>Combinamos</h3><p>Definimos dias, horários e o que você mais quer aprender.</p></div>
+<div class="card"><div class="num">3</div><h3>Aulas</h3><p>Encontros individuais, no seu ritmo, com exemplos reais.</p></div>
+<div class="card"><div class="num">4</div><h3>Prática segura</h3><p>Você treina no robô de simulação, com dinheiro de mentira.</p></div>
+</div>
+</div>
+</section>
+
+<section style="background:#0e1722">
+<div class="wrap">
+<h2>O que você pode esperar</h2>
+<p class="sub">Falamos com honestidade sobre o que a mentoria entrega e o que ela não entrega.</p>
+<div class="nao">
+<div class="card"><h3 style="margin-bottom:10px">O que a mentoria faz</h3>
+<ul class="lista sim">
+<li>Explica cripto em linguagem simples</li>
+<li>Ensina a proteger a sua carteira e a evitar golpes</li>
+<li>Mostra como medir e limitar o risco</li>
+<li>Deixa você treinar sem arriscar dinheiro</li>
+</ul></div>
+<div class="card"><h3 style="margin-bottom:10px">O que ela não faz</h3>
+<ul class="lista nop">
+<li>Não promete lucro, renda ou ganho garantido</li>
+<li>Não indica qual moeda comprar ou vender</li>
+<li>Não administra dinheiro de ninguém</li>
+<li>Não substitui um contador ou um advogado</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Perguntas frequentes</h2>
+<p class="sub">As dúvidas mais comuns antes de começar.</p>
+<details><summary>Eu preciso saber alguma coisa antes?</summary><p>Não. As aulas começam do zero. Basta ter um computador ou celular com internet.</p></details>
+<details><summary>Preciso ter dinheiro para investir?</summary><p>Não. Você aprende primeiro e treina com dinheiro de mentira. Qualquer valor real é uma decisão sua, depois, e só deve ser um valor que você aceite perder.</p></details>
+<details><summary>As aulas são online ou presenciais?</summary><p>Os dois. Online por videochamada, ou presencial em Brasília, combinando local e horário.</p></details>
+<details><summary>Vocês dizem em qual moeda eu devo investir?</summary><p>Não. Ensinamos como funciona, como medir o risco e como se proteger. A decisão de comprar ou vender é sempre sua.</p></details>
+<details><summary>Vou ganhar dinheiro com cripto depois da mentoria?</summary><p>Ninguém pode prometer isso. Criptomoedas oscilam muito e envolvem risco, inclusive de perder todo o valor. O objetivo aqui é você decidir com conhecimento, e não por impulso.</p></details>
+<details><summary>Como pago e como remarco uma aula?</summary><p>O pagamento é combinado no contato, por Pix ou link de pagamento. Aulas podem ser remarcadas com aviso de pelo menos 24 horas.</p></details>
+</div>
+</div>
+</section>
+
+<section style="padding-top:20px">
+<div class="wrap">
+<div class="final">
+<h2>Pronto para começar com segurança?</h2>
+<p>Fale com a gente, conte o seu momento e escolha o pacote que combina com você.</p>
+<a class="btn" id="final-btn" href="#">Chamar para conversar</a>
+</div>
+<div class="aviso">
+Conteúdo educativo. Esta mentoria não é recomendação de compra ou venda de criptomoedas, nem consultoria de investimento. Criptomoedas envolvem risco, inclusive de perder todo o valor investido. Resultados passados não garantem resultados futuros. Exercícios de simulação usam dinheiro de mentira.<br>
+Criptomoedas de Brasília · criptomoedasdebrasilia.com.br · acessoria@criptomoedasdebrasilia.com.br · @criptomoedasdebrasilia
+</div>
+</div>
+</section>
+
+<script>
+/* ====== EDITE AQUI: preços, nomes e contato ====== */
+var CONFIG = {
+  whatsapp: "",   /* so os numeros com DDI e DDD, ex.: 5561995936454. Se deixar vazio, os botoes abrem o e-mail */
+  email: "acessoria@criptomoedasdebrasilia.com.br",
+  planos: [
+    {nome: "Primeiros Passos", aulas: 2,  preco: 229},
+    {nome: "Do Zero ao Seguro", aulas: 5,  preco: 549},
+    {nome: "Jornada Completa", aulas: 10, preco: 990}
+  ]
+};
+/* ====== daqui para baixo nao precisa mexer ====== */
+function brl(v){return "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:0,maximumFractionDigits:0})}
+function link(msg){
+  if(CONFIG.whatsapp){return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg)}
+  return "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Mentoria de criptomoedas") + "&body=" + encodeURIComponent(msg)
+}
+CONFIG.planos.forEach(function(p,i){
+  var n=i+1;
+  document.getElementById("p"+n+"-nome").textContent = p.nome;
+  document.getElementById("p"+n+"-preco").innerHTML = brl(p.preco) + " <small>no pacote</small>";
+  document.getElementById("p"+n+"-hora").textContent = p.aulas + " aulas · cerca de " + brl(Math.round(p.preco/p.aulas)) + " por aula";
+  document.getElementById("p"+n+"-btn").href = link("Olá! Tenho interesse no pacote " + p.nome + " (" + p.aulas + " aulas) da mentoria de criptomoedas.");
+});
+document.getElementById("final-btn").href = link("Olá! Quero conversar sobre a mentoria de criptomoedas.");
+</script>
+</body>
+</html>
