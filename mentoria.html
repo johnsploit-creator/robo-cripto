@@ -215,7 +215,7 @@ Criptomoedas de Brasília · criptomoedasdebrasilia.com.br · acessoria@criptomo
 <script>
 /* ====== EDITE AQUI: preços, nomes e contato ====== */
 var CONFIG = {
-  whatsapp: "",   /* so os numeros com DDI e DDD, ex.: 5561995936454. Se deixar vazio, os botoes abrem o e-mail */
+  whatsapp: "5561995936454",   /* so os numeros com DDI e DDD, ex.: 5561999999999. Se deixar vazio, os botoes abrem o e-mail */
   email: "acessoria@criptomoedasdebrasilia.com.br",
   planos: [
     {nome: "Primeiros Passos", aulas: 2,  preco: 229},
@@ -237,6 +237,7 @@ CONFIG.planos.forEach(function(p,i){
   document.getElementById("p"+n+"-btn").href = link("Olá! Tenho interesse no pacote " + p.nome + " (" + p.aulas + " aulas) da mentoria de criptomoedas.");
 });
 document.getElementById("final-btn").href = link("Olá! Quero conversar sobre a mentoria de criptomoedas.");
+(function(){var a=document.querySelectorAll("[id$='-btn']");for(var i=0;i<a.length;i++){if(a[i].tagName==="A"){a[i].target="_blank";a[i].rel="noopener"}}})();
 </script>
 </body>
 </html>
